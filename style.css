@@ -1,0 +1,133 @@
+/* Basic Reset and Font */
+body {
+    margin: 0;
+    padding: 0;
+     font-family: 'Roboto', sans-serif;/* A common, clean font similar to the image */
+    background-color: #f0f2f5; /* Light grey background similar to Facebook */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 380px; /* Adjust width to make it look like the image */
+    text-align: center;
+    padding: 20px;
+}
+
+/* Header/Logo Section */
+.header {
+    margin-bottom: 20px;
+}
+
+.facebook-logo{
+   color: #1877f2; /* Facebook Blue */
+    font-size: 58px; /* Large font size for logo */
+    font-weight: 700;
+    margin: 0 0 10px 0;
+}
+
+.tagline {
+    font-size: 20px;
+    color: #1c1e21;
+    margin-top: 0;
+    line-height: 28px;
+    font-weight: 400;
+}
+
+/* Login Box/Form */
+.login-box {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .1);
+    padding: 15px;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    font-size: 17px;
+    box-sizing: border-box; /* Includes padding in the element's total width and height */
+}
+
+/* Log In Button */
+.login-btn {
+    background-color: #1877f2; /* Facebook Blue */
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 0;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.login-btn:hover {
+    background-color: #166fe5;
+}
+
+/* Forgotten Password Link */
+.forgot-password {
+    color: #1877f2;
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* Divider Line */
+.divider {
+    border: 0;
+    border-top: 1px solid #dadde1;
+    margin: 10px 0;
+}
+
+/* Create New Account Button */
+.create-account-btn {
+    background-color: #42b72a; /* Facebook Green */
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 16px;
+    cursor: pointer;
+    width: 70%; /* Adjust to look like the image */
+    margin: 0 auto 10px auto;
+    transition: background-color 0.15s;
+}
+
+.create-account-btn:hover {
+    background-color: #36a420;
+}
+
+/* Create a Page link */
+.create-page {
+    font-size: 13px;
+    color: #1c1e21;
+    margin-top: 25px;
+}
+
+.create-page a {
+    text-decoration: none;
+    color: #1c1e21;
+    font-weight: 700;
+}
+
+.create-page a:hover {
+    text-decoration: underline;
+}
